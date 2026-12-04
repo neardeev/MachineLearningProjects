@@ -20,7 +20,7 @@ The main objectives are:
 - Compare both classifiers using accuracy, precision, and recall.
   
 ## 2. Approach
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neardeev/MachineLearningProjects/blob/main/Files/)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neardeev/MachineLearningProjects/blob/main/Files/LDA_NaiveBayes.ipynb)
 ### 2.1 Bayesian Binary Classification
 
 A synthetic two-dimensional binary classification dataset was generated using multivariate Gaussian distributions.
@@ -40,7 +40,7 @@ $p(x|y=0)p(y=0)-p(x|y=1)p(y=1)=0$
 
 This visualization demonstrates how Bayesian classification separates two classes using their probability distributions.
 
-<img src="images\img.png" alt="$W = 0.02758 \cdot g^3$" width="750">
+<img src="images\img1.png" alt="Bayesian Binary Classification" width="750">
 
 
 ### 2.2. Linear Discriminant Analysis (LDA)
@@ -77,7 +77,7 @@ The predicted class is determined by the sign of this function.
 
 A synthetic dataset with two classes sharing the same covariance matrix was generated. The implemented LDA classifier was used to predict labels over a two-dimensional grid and visualize the resulting linear decision boundary.
 
-<img src="images\img1.png" alt="$W = 0.02758 \cdot g^3$" width="750">
+<img src="images\img3.png" alt="$Linear Discriminant Analysis$" width="750">
 
 ### 2.3. Gaussian Naive Bayes
 
@@ -107,7 +107,7 @@ $\hat{y}=\arg\max_c \log p(y=c|x)$
 
 The Gaussian Naive Bayes classifier was trained on a two-dimensional dataset and used to visualize its decision boundary.
 
-<img src="images\img2.png" alt="$W = 0.02758 \cdot g^3$" width="750">
+<img src="images\img3.png" alt="$Gaussian Naive Bayes$" width="750">
 
 ## 3. Experiments and Results
 
