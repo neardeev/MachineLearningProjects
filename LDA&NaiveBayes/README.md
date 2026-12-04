@@ -20,7 +20,7 @@ The main objectives are:
 - Compare both classifiers using accuracy, precision, and recall.
   
 ## 2. Approach
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neardeev/MachineLearningProjects/blob/main/Files/LDA_NaiveBayes.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neardeev/MachineLearningProjects/blob/main/LDA_NaiveBayes.ipynb)
 ### 2.1 Bayesian Binary Classification
 
 A synthetic two-dimensional binary classification dataset was generated using multivariate Gaussian distributions.
@@ -77,7 +77,7 @@ The predicted class is determined by the sign of this function.
 
 A synthetic dataset with two classes sharing the same covariance matrix was generated. The implemented LDA classifier was used to predict labels over a two-dimensional grid and visualize the resulting linear decision boundary.
 
-<img src="images\img3.png" alt="$Linear Discriminant Analysis$" width="750">
+<img src="images\img2.png" alt="$Linear Discriminant Analysis$" width="750">
 
 ### 2.3. Gaussian Naive Bayes
 
