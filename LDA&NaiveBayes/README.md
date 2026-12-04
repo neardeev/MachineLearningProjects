@@ -18,6 +18,9 @@ The main objectives are:
 - Implement a custom LDA classifier.
 - Implement a custom Gaussian Naive Bayes classifier.
 - Compare both classifiers using accuracy, precision, and recall.
+
+[↑ Back to contents](#contents)
+
   
 ## 2. Approach
 
@@ -111,6 +114,10 @@ The Gaussian Naive Bayes classifier was trained on a two-dimensional dataset and
 
 <img src="images\img3.png" alt="$Gaussian Naive Bayes$" width="750">
 
+
+[↑ Back to contents](#contents)
+
+
 ## 3. Experiments and Results
 
 Both custom classifiers were evaluated on a synthetic binary classification dataset generated using `sklearn.datasets.make_classification`.
@@ -136,6 +143,7 @@ However, their precision and recall values differed:
 - **LDA achieved higher precision (0.875)** compared to Naive Bayes (0.846). This means that LDA produced fewer false positive predictions.
 - **Naive Bayes achieved higher recall (0.880)** compared to LDA (0.840). This means that Naive Bayes identified a larger proportion of actual positive samples and produced fewer false negatives.
 
+[↑ Back to contents](#contents)
 
 
 ## 4. Implementation Details
@@ -146,6 +154,9 @@ However, their precision and recall values differed:
 - **Evaluation metrics:** Accuracy, Precision, Recall
 - **Dataset:** Synthetic datasets generated using NumPy and scikit-learn
 
+[↑ Back to contents](#contents)
+
+
 ## 5. My Contribution
 - Estimated class means, covariance matrices, and prior probabilities.
 - Visualized Bayesian decision boundaries for binary classification.
@@ -153,3 +164,6 @@ However, their precision and recall values differed:
 - Implemented a custom Gaussian Naive Bayes classifier.
 - Compared both classifiers using accuracy, precision, and recall.
 - Analyzed the experimental results and compared the strengths of the two classification approaches
+
+[↑ Back to contents](#contents)
+
