@@ -21,7 +21,7 @@ The main objectives are:
   
 ## 2. Approach
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neardeev/MachineLearningProjects/blob/main/LDA_NaiveBayes.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neardeev/MachineLearningProjects/blob/main/LDA&NaiveBayes/LDA_NaiveBayes.ipynb)
 
 ### 2.1 Bayesian Binary Classification
 
