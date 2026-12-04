@@ -104,7 +104,7 @@ Plotted the distribution of PCA eigenvalues to examine how variance is distribut
 
 The eigenvalues are sorted in descending order, allowing the most informative components to be identified.
 
-<img src="images\img2.png" alt="$Linear Discriminant Analysis$" width="750">
+<img src="images\img2.png" alt="$Eigenvalue Distribution$" width="750">
 
 ### 3.3. Cumulative Explained Variance
 
@@ -112,7 +112,7 @@ Calculated and visualized the cumulative explained variance ratio.
 
 **Observation:** The first 15 principal components capture approximately 60% of the total variance. This demonstrates that a relatively small number of components can represent a substantial portion of the information in the original 784-dimensional dataset.
 
-<img src="images\img3.png" alt="$Linear Discriminant Analysis$" width="750">
+<img src="images\img3.png" alt="$Cumulative Explained Variance$" width="750">
 
 ### 3.4. Two-Dimensional PCA Visualization
 
@@ -120,7 +120,7 @@ Projected MNIST samples onto the first two principal components and visualized t
 
 **Observation:** The digit classes exhibit significant overlap in the two-dimensional PCA space and are not linearly separable. The first two components are therefore insufficient for accurately distinguishing all digit classes.
 
-<img src="images\img4.png" alt="$Linear Discriminant Analysis$" width="750">
+<img src="images\img4.png" alt="$Two-Dimensional PCA Visualization$" width="750">
 
 ### 3.5. Classification Performance Comparison
 
