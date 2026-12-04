@@ -21,6 +21,9 @@ The main objectives are to:
 - Compare classification performance on raw pixel features and PCA-transformed features.
 - Investigate the influence of the number of principal components and the number of neighbors on classification accuracy.
 
+[↑ Back to contents](#contents)
+
+
 ## 2. Approach
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neardeev/MachineLearningProjects/blob/main/PCA&kNN/PCA_kNN.ipynb)
@@ -90,6 +93,9 @@ $d(x,x_i)=\sqrt{\sum_{j=1}^{d}(x_j-x_{ij})^2}$
 
 The implementation uses the `Counter` class to perform majority voting.
 
+[↑ Back to contents](#contents)
+
+
 ## 3. Experiments and Results
 
 ### 3.1. MNIST Data Visualization
@@ -143,6 +149,8 @@ PCA reduced the feature dimensionality from 784 to 54 features, corresponding to
 
 The results show that PCA slightly improved classification accuracy while significantly reducing the dimensionality of the data. Although the accuracy improvement was modest (0.7 percentage points), the reduction in the number of features is substantial.
 
+[↑ Back to contents](#contents)
+
 
 ## 4. Implementation Details
 
@@ -157,6 +165,9 @@ The results show that PCA slightly improved classification accuracy while signif
 
 Both PCA and kNN were implemented from scratch. External libraries were used for dataset loading, data splitting, evaluation, and visualization rather than for fitting the PCA or kNN models.
 
+[↑ Back to contents](#contents)
+
+
 ## 5. My Contribution
 
 - Implemented PCA from scratch using covariance matrix computation and eigenvalue decomposition.
@@ -166,4 +177,7 @@ Both PCA and kNN were implemented from scratch. External libraries were used for
 - Implemented a kNN classifier from scratch using Euclidean distance and majority voting.
 - Evaluated kNN on the original 784-dimensional pixel features.
 - Combined PCA and kNN to investigate the effect of dimensionality reduction on classification.
-- Performed a grid search over the number of principal components and the number of nearest neighbors to identify the best-performing configuration.
+- Performed a grid search over the number of principal components and the number of nearest neighbors to identify the best-performing configuration.\
+
+[↑ Back to contents](#contents)
+
