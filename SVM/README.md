@@ -147,8 +147,13 @@ The experiments showed that increasing polynomial degree can reduce the number o
 
 However, a lower number of support vectors does not necessarily indicate better generalization. Model performance must also be evaluated using decision boundaries and classification accuracy.
 
-<img src="images\img5.png" alt="$Linear Discriminant Analysis$" width="750">
-<img src="images\img6.png" alt="$Linear Discriminant Analysis$" width="750">
+$p=2$: 
+
+<img src="images\img5.png" alt="$Kernel:poly2$" width="750">
+
+$p=5$:
+
+<img src="images\img6.png" alt="$Kernel:poly5$" width="750">
 
 ### 3.5. RBF Kernel Experiments
 
@@ -162,7 +167,7 @@ The experiments demonstrated that:
 
 These observations illustrate the importance of selecting an appropriate kernel bandwidth to balance model flexibility and generalization.
 
-<img src="images\img7.png" alt="$Linear Discriminant Analysis$" width="750">
+<img src="images\img7.png" alt="$Kernel:rbf$" width="750">
 
 ## 4. Implementation Details
 
