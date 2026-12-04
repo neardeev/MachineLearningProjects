@@ -22,7 +22,7 @@ The main objectives are to:
 
 ## 2. Approach
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neardeev/MachineLearningProjects/blob/main/SVM/SVM.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neardeev/MachineLearningProjects/blob/main/Oracles&GradientDescent/oracles_grad.ipynb)
 
 ### Optimization methods
 
@@ -100,7 +100,7 @@ A three-by-three set of contour and trajectory plots was generated. The plots il
 
 For plotting, the notebook performs an additional 40 optimization steps and records those points separately. Therefore, these plotted paths are 40-step visualization trajectories, not necessarily the complete histories of the preceding optimizer calls.
 
-<img src="images\img1.png" alt="$$" width="750">
+<img src="images\img1.png" alt="$GD trajectories$" width="750">
 
 ### 3.2. Dependence of iteration count on condition number and dimension
 
@@ -114,6 +114,8 @@ The experiment used dimensions $n\in\{10,100\}$, 13 logarithmically spaced condi
 The plotted results show that the iteration count increases substantially as $\kappa$ grows. The curves for dimensions 10 and 100 are close to one another in this experiment. At large condition numbers, the curves reach the 20,000-iteration limit.
 
 The 20,000-iteration plateau represents the configured maximum, not verified convergence. The notebook plots the iteration counts but does not print the exact values for all condition numbers.
+
+<img src="images\img2.png" alt="$Gradient Descent: Dependence on Condition Number$" width="750">
 
 ### 3.3. Gradient Descent and Newton-CG on logistic regression datasets
 
@@ -146,6 +148,17 @@ The following table summarizes the final results:
 
 Newton-CG converged on all three datasets in 6–12 iterations, while Gradient Descent did not reach the stopping criterion within the 200-iteration limit. However, Newton-CG was not always faster: it required more time on `w8a` and `gisette_scale`, but performed better on `real-sim`. This illustrates the trade-off between the number of iterations and the computational cost of each iteration.
 
+**w8a**:
+
+<img src="images\img3.png" alt="$w8a$" width="750">
+
+**gisette_scale**:
+
+<img src="images\img4.png" alt="$gisette_scale$" width="750">
+
+**real-sim**:
+
+<img src="images\img5.png" alt="$real-sim$" width="750">
 
 ## 4. Details
 
