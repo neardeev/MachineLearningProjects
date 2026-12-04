@@ -20,6 +20,8 @@ The main objectives are to:
 - Investigate how the condition number and problem dimension affect Gradient Descent convergence.
 - Compare Gradient Descent and Newton-CG on real-world sparse logistic regression datasets.
 
+[↑ Back to contents](#contents)
+
 ## 2. Approach
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neardeev/MachineLearningProjects/blob/main/Oracles&GradientDescent/oracles_grad.ipynb)
@@ -59,6 +61,9 @@ with gradient $\nabla f(x)=Ax-b$ and Hessian $A$.
 $f(x)=\frac1m\sum_{i=1}^{m}\log\left(1+\exp(-b_i a_i^Tx)\right)
 +\frac{\lambda}{2}\|x\|_2^2.$
 It operates on CSR sparse matrices and provides the objective, gradient, and Hessian-vector product. The Hessian-vector product is used by Newton-CG without explicitly forming the Hessian.
+
+[↑ Back to contents](#contents)
+
 
 ## 3. Experiments and Results
 
@@ -160,6 +165,9 @@ Newton-CG converged on all three datasets in 6–12 iterations, while Gradient D
 
 <img src="images\img5.png" alt="$real-sim$" width="750">
 
+[↑ Back to contents](#contents)
+
+
 ## 4. Details
 
 - **Programming language:** Python.
@@ -171,6 +179,9 @@ Newton-CG converged on all three datasets in 6–12 iterations, while Gradient D
 - **Data loading:** `sklearn.datasets.load_svmlight_file` loads the LIBSVM datasets.
 - **Visualization:** Matplotlib is used for contour plots, optimization trajectories, and convergence curves. The 2D trajectory experiment also imports `plot_levels` and `plot_trajectory` from `plot_trajectory_2d`.
 
+[↑ Back to contents](#contents)
+
+
 ## 5. My Contribution
 
 - Implemented line-search step selection with Constant, Armijo backtracking, and Wolfe strategies, including an Armijo fallback.
@@ -181,3 +192,4 @@ Newton-CG converged on all three datasets in 6–12 iterations, while Gradient D
 - Evaluated the dependence of Gradient Descent iteration counts on condition number for dimensions 10 and 100.
 - Compared Gradient Descent and Newton-CG on `w8a`, `gisette_scale`, and `real-sim` using objective and relative squared gradient-norm plots against wall-clock time.
 
+[↑ Back to contents](#contents)
