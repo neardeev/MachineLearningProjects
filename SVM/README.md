@@ -21,6 +21,8 @@ The main objectives are to:
 - Investigate the impact of hyperparameters: regularization parameter ($C$), polynomial degree ($p$), and RBF kernel width ($\gamma$).
 - Compare model behavior on linearly separable, non-linearly separable, and overlapping datasets.
 
+[↑ Back to contents](#contents)
+
 ## 2. Approach
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neardeev/MachineLearningProjects/blob/main/SVM/SVM.ipynb)
@@ -104,6 +106,9 @@ The RBF parameter $\gamma$ controls the kernel bandwidth: smaller values produce
 
 Support vectors are identified using non-zero dual coefficients $\alpha_n > \text{tol}$. The bias term is estimated using support vectors with coefficients strictly between zero and $C$.
 
+[↑ Back to contents](#contents)
+
+
 ## 3. Experiments and Results
 
 
@@ -169,6 +174,9 @@ These observations illustrate the importance of selecting an appropriate kernel 
 
 <img src="images\img7.png" alt="$Kernel:rbf$" width="750">
 
+[↑ Back to contents](#contents)
+
+
 ## 4. Implementation Details
 
 - **Optimization:** `cvxopt.solvers.qp`
@@ -178,6 +186,9 @@ These observations illustrate the importance of selecting an appropriate kernel 
 - **Evaluation:** support vector counts and decision boundary visualizations.
 
 All SVM optimization formulations and classifier implementations were developed from scratch. External libraries were used for dataset generation, train/test splitting, evaluation, and visualization rather than for fitting the SVM models.
+
+[↑ Back to contents](#contents)
+
 
 ## 5. My Contribution
 
@@ -189,3 +200,6 @@ All SVM optimization formulations and classifier implementations were developed 
 - Created visualizations of decision boundaries, margins, and support vectors.
 - Conducted hyperparameter experiments involving ($C$), polynomial degree ($p$), and RBF bandwidth ($\gamma$).
 - Analyzed the influence of hyperparameters on model flexibility, support vector counts, and classification behavior.
+
+[↑ Back to contents](#contents)
+
