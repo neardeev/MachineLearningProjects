@@ -1,11 +1,11 @@
 # Task 2: Gaussian Distribution, Linear Discriminant Analysis, and Naive Bayes
 
 ## Contents
-- [Problem](#1.-problem)
-- [Approach](#2.-approach)
-- [Experiments and Results](#3.-experiments-and-results)
-- [Implementation Details](#4.-implementation-details)
-- [My contribution](#5.-my-contribution)
+- [Problem](#1-problem)
+- [Approach](#2-approach)
+- [Experiments and Results](#3-experiments-and-results)
+- [Implementation Details](#4-implementation-details)
+- [My contribution](#5-my-contribution)
 
 
 ## 1. Problem
