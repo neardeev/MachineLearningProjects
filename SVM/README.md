@@ -119,9 +119,9 @@ Investigated the influence of $C$ on:
 - The trade-off between margin maximization and classification errors.
 
 The experiments demonstrate that smaller $C$ values impose stronger regularization, allowing more margin violations, while larger values penalize misclassifications more heavily.
+<img src="images\img1.png" alt="$Linear Discriminant Analysis$" width="750">
 <img src="images\img2.png" alt="$Linear Discriminant Analysis$" width="750">
-<img src="images\img2.png" alt="$Linear Discriminant Analysis$" width="750">
-<img src="images\img2.png" alt="$Linear Discriminant Analysis$" width="750">
+<img src="images\img3.png" alt="$Linear Discriminant Analysis$" width="750">
 
 ### 3.2. Explicit Quadratic Feature Mapping
 
@@ -129,7 +129,7 @@ Applied quadratic feature expansion to transform non-linearly separable data int
 
 The resulting linear decision boundary in the transformed space corresponds to a non-linear boundary in the original 2D space.
 
-<img src="images\img2.png" alt="$Linear Discriminant Analysis$" width="750">
+<img src="images\img4.png" alt="$Linear Discriminant Analysis$" width="750">
 
 ### 3.3. Kernel SVM Comparison
 
@@ -147,7 +147,8 @@ The experiments showed that increasing polynomial degree can reduce the number o
 
 However, a lower number of support vectors does not necessarily indicate better generalization. Model performance must also be evaluated using decision boundaries and classification accuracy.
 
-<img src="images\img2.png" alt="$Linear Discriminant Analysis$" width="750">
+<img src="images\img5.png" alt="$Linear Discriminant Analysis$" width="750">
+<img src="images\img6.png" alt="$Linear Discriminant Analysis$" width="750">
 
 ### 3.5. RBF Kernel Experiments
 
@@ -161,7 +162,7 @@ The experiments demonstrated that:
 
 These observations illustrate the importance of selecting an appropriate kernel bandwidth to balance model flexibility and generalization.
 
-<img src="images\img2.png" alt="$Linear Discriminant Analysis$" width="750">
+<img src="images\img7.png" alt="$Linear Discriminant Analysis$" width="750">
 
 ## 4. Implementation Details
 
