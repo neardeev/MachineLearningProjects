@@ -20,7 +20,9 @@ The main objectives are:
 - Compare both classifiers using accuracy, precision, and recall.
   
 ## 2. Approach
+
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neardeev/MachineLearningProjects/blob/main/LDA_NaiveBayes.ipynb)
+
 ### 2.1 Bayesian Binary Classification
 
 A synthetic two-dimensional binary classification dataset was generated using multivariate Gaussian distributions.
