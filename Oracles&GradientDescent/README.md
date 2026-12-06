@@ -1,4 +1,4 @@
-# Task 4 Oracles and Gradient Descent
+# Task 4: Oracles and Gradient Descent
 
 ## Contents
 - [Problem](#1-problem)
