@@ -70,11 +70,13 @@ Implementation of Linear and Kernel Support Vector Machines from scratch using Q
 - Visualized decision boundaries, margins, and support vectors.
 - Investigated the influence of regularization parameter `C`, polynomial degree `p`, and RBF bandwidth `gamma`.
 
-**Experiments:**
-- Compared linear and non-linear decision boundaries on synthetic datasets.
-- Analyzed the trade-off between margin maximization and classification errors.
-- Investigated how kernel parameters affect model flexibility and the number of support vectors.
-- Compared Linear, Polynomial, and RBF kernels on different classification problems.
+**Results:**
+
+- **Linear SVM:** On linearly separable data, increasing $C$ reduced the number of support vectors from 36 to 3. On poorly separable data, the number decreased from 84 to 35. For non-linearly separable data, all 200 samples remained support vectors across the tested $C$ values.
+
+- **Polynomial Kernel:** Increasing the polynomial degree reduced the number of support vectors. The degree-5 kernel achieved error-free separation at $C=1$ with 13 support vectors, while the degree-2 kernel achieved it at $C=10$ with 8 support vectors.
+
+- **RBF Kernel:** The number of support vectors varied with $\gamma$, ranging from 41 at $\gamma=0.5$ to 200 at $\gamma=12$. None of the tested $\gamma$ values achieved error-free classification.
 
 [View Project](./SVM/README.md) | [Open Notebook in Google Colab](https://colab.research.google.com/github/neardeev/MachineLearningProjects/blob/main/SVM/SVM.ipynb)
 
