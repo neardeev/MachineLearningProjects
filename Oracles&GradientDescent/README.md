@@ -168,7 +168,7 @@ Newton-CG converged on all three datasets in 6–12 iterations, while Gradient D
 [↑ Back to contents](#contents)
 
 
-## 4. Details
+## 4. Implementation Details
 
 - **Programming language:** Python.
 - **Datasets:** `w8a.txt`, `gisette_scale.bz2`, `real-sim.bz2`.
