@@ -102,7 +102,7 @@ $K(\boldsymbol{x},\boldsymbol{x}')
 -\frac{\|\boldsymbol{x}-\boldsymbol{x}'\|^2}{2\gamma}
 \right)$
 
-The RBF parameter $\gamma$ controls the kernel bandwidth: smaller values produce wider kernels and smoother influence, while larger values produce narrower, more localized kernels.
+The RBF parameter $\gamma$ controls the kernel bandwidth: smaller values produce narrower kernels with more localized influence, while larger values produce wider kernels with smoother influence.
 
 Support vectors are identified using non-zero dual coefficients $\alpha_n > \text{tol}$. The bias term is estimated using support vectors with coefficients strictly between zero and $C$.
 
@@ -111,22 +111,61 @@ Support vectors are identified using non-zero dual coefficients $\alpha_n > \tex
 
 ## 3. Experiments and Results
 
-
-
 ### 3.1. Linear SVM
 
-Tested the primal Linear SVM on synthetic 2D datasets with different levels of linear separability.
+The primal Linear SVM was tested on three synthetic 2D datasets with different levels of linear separability:
 
-Investigated the influence of $C$ on:
+- Linearly Separable
+- Non-Linearly Separable
+- Poorly Separable
 
-- Decision boundaries and margin widths.
-- Number of support vectors.
-- The trade-off between margin maximization and classification errors.
+The influence of the regularization parameter `C` on the number of support vectors was investigated.
 
-The experiments demonstrate that smaller $C$ values impose stronger regularization, allowing more margin violations, while larger values penalize misclassifications more heavily.
-<img src="images\img1.png" alt="$Linear Discriminant Analysis$" width="750">
-<img src="images\img2.png" alt="$Linear Discriminant Analysis$" width="750">
-<img src="images\img3.png" alt="$Linear Discriminant Analysis$" width="750">
+**Linearly Separable Dataset**
+
+| C | Number of Support Vectors |
+|---:|---:|
+| 0.01 | 36 |
+| 0.1 | 9 |
+| 1 | 3 |
+| 10 | 3 |
+| 100 | 3 |
+
+<img src="images\img1.png" alt="$*Linearly Separable Dataset$" width="850">
+
+**Non-Linearly Separable Dataset**
+
+| C | Number of Support Vectors |
+|---:|---:|
+| 0.01 | 200 |
+| 0.1 | 200 |
+| 1 | 200 |
+| 10 | 200 |
+| 100 | 200 |
+
+<img src="images\img2.png" alt="$Non-Linearly Separable Dataset$" width="850">
+
+**Poorly Separable Dataset**
+
+| C | Number of Support Vectors |
+|---:|---:|
+| 0.01 | 84 |
+| 0.1 | 49 |
+| 1 | 39 |
+| 10 | 36 |
+| 100 | 35 |
+
+<img src="images\img3.png" alt="$Poorly Separable Dataset$" width="850">
+
+#### Observations
+
+- **Linearly Separable Dataset:** With a small value of `C = 0.01`, the margin is more flexible, resulting in 36 support vectors. As `C` increases, the number of support vectors decreases. For `C >= 1`,the dataset is classified without errors, and the solution stabilizes at 3 support vectors, indicating that the dataset can be separated with a maximum-margin hyperplane.
+
+- **Non-Linearly Separable Dataset:** All 200 samples become support vectors for every tested value of `C`. A linear decision boundary cannot adequately represent the circular structure of the data, regardless of the regularization parameter.
+
+- **Poorly Separable Dataset:** The number of support vectors decreases from 84 to 35 as `C` increases. A stricter penalty for classification errors leads to a more constrained margin. However, the number of support vectors remains higher than for the linearly separable dataset because of the overlap between classes.
+
+Overall, the experiments demonstrate that the effect of `C` depends on the structure of the dataset. Increasing `C` generally reduces the number of support vectors in the linearly and poorly separable cases, while it has no effect on the support vector count for the non-linearly separable dataset.
 
 ### 3.2. Explicit Quadratic Feature Mapping
 
@@ -144,35 +183,75 @@ Compared Linear, Polynomial, and RBF kernels on synthetic 2D datasets.
 - **Polynomial Kernel:** Captures non-linear relationships, with model flexibility influenced by polynomial degree $p$ and regularization parameter $C$.
 - **RBF Kernel:** Produces flexible non-linear decision boundaries, with kernel bandwidth controlled by $\gamma$.
 
+
 ### 3.4. Polynomial Kernel Experiments
 
-Investigated the influence of polynomial degree and regularization strength using different combinations of $C$ and $p$.
+Investigated the influence of polynomial degree (`p`) and regularization parameter (`C`) on the decision boundary and the number of support vectors.
 
-The experiments showed that increasing polynomial degree can reduce the number of support vectors and provide more flexible decision boundaries.
 
-However, a lower number of support vectors does not necessarily indicate better generalization. Model performance must also be evaluated using decision boundaries and classification accuracy.
+**Polynomial Kernel, degree = 2**
 
-$p=2$: 
+| C | Number of Support Vectors |
+|---:|---:|
+| 0.01 | 200 |
+| 0.1 | 143 |
+| 1 | 29 |
+| 10 | 8 |
+| 100 | 6 |
 
-<img src="images\img5.png" alt="$Kernel:poly2$" width="750">
+<img src="images\img5.png" alt="$Kernel:poly2$" width="850">
 
-$p=5$:
+**Polynomial Kernel, degree = 5**
 
-<img src="images\img6.png" alt="$Kernel:poly5$" width="750">
+| C | Number of Support Vectors |
+|---:|---:|
+| 0.01 | 106 |
+| 0.1 | 25 |
+| 1 | 13 |
+| 10 | 13 |
+| 100 | 13 |
+
+<img src="images\img6.png" alt="$Kernel:poly5$" width="850">
+
+#### Observations
+
+- **Effect of polynomial degree:** Increasing the polynomial degree from 2 to 5 substantially reduces the number of support vectors at the same values of `C`. For example, at `C = 0.1`, the number decreases from 143 to 25, while at `C = 0.01`, it decreases from 200 to 106. This indicates that a higher-degree polynomial kernel provides a more flexible decision boundary.
+
+- **Effect of regularization for degree = 2:** The number of support vectors decreases from 200 to 6 as `C` increases. The decision boundary achieves error-free separation at `C = 10`.
+
+- **Effect of regularization for degree = 5:** Error-free separation is achieved at a lower regularization value, `C = 1`, with 13 support vectors. Increasing `C` further does not change the number of support vectors.
+
+Overall, increasing the polynomial degree allows the model to achieve error-free separation with a smaller value of `C` and substantially fewer support vectors. However, a lower support vector count does not necessarily imply better generalization, so decision boundaries and classification accuracy should also be considered.
+
 
 ### 3.5. RBF Kernel Experiments
 
-Evaluated several values of $\gamma$ while keeping $C$ fixed.
+Investigated the influence of the RBF kernel parameter (`gamma`) while keeping the regularization parameter fixed at `C = 1`.
 
-The experiments demonstrated that:
+#### Experimental Results
 
-- Small $\gamma$ produces a wider kernel bandwidth and smoother decision boundaries.
-- Larger $\gamma$ produces more localized influence and potentially more complex boundaries.
-- The number of support vectors does not necessarily change monotonically with $\gamma$.
+| Gamma | Number of Support Vectors |
+|---:|---:|
+| 0.01 | 119 |
+| 0.5 | 41 |
+| 1 | 60 |
+| 12 | 200 |
 
-These observations illustrate the importance of selecting an appropriate kernel bandwidth to balance model flexibility and generalization.
+<img src="images\img7.png" alt="$Kernel:rbf$" width="850">
 
-<img src="images\img7.png" alt="$Kernel:rbf$" width="750">
+#### Observations
+
+- **Gamma = 0.01:** The very narrow kernel bandwidth results in highly localized influence of individual training samples. The model can produce a more flexible decision boundary.
+
+- **Gamma = 0.5:** The number of support vectors reaches its minimum (41) among the tested configurations. This suggests a more compact SVM solution.
+
+- **Gamma = 1:** The number of support vectors increases to 60, showing that the support vector count does not change monotonically with the kernel parameter.
+
+- **Gamma = 12:** The very wide kernel bandwidth results in all 200 training samples becoming support vectors.
+
+Classification errors were observed for all tested values of `gamma`, meaning that none of the tested configurations achieved perfect separation of the training data.
+
+Overall, the experiments demonstrate that the RBF kernel parameter controls the width of the kernel and influences the resulting decision boundary and number of support vectors. Among the tested configurations, `gamma = 0.5` produced the smallest number of support vectors, but this alone does not establish better classification performance or generalization.
 
 [↑ Back to contents](#contents)
 
